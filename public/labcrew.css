@@ -1,0 +1,19 @@
+body {
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  line-height: 1.7;
+  letter-spacing: normal;
+}
+
+.intro h1, h2 { letter-spacing: -.02em; text-wrap: balance; }
+button, nav a, summary { touch-action: manipulation; }
+dialog { overscroll-behavior: contain; }
+.motion, .sos, .choice button, dialog button { min-height: 44px; }
+.card :focus-visible, .test :focus-visible, details :focus-visible { outline-offset: 1px; }
+
+@media (hover: hover) {
+  nav a:not([aria-current]):hover, .gear button[aria-pressed="false"]:hover,
+  .choice button[aria-pressed="false"]:hover, .parts button[aria-pressed="false"]:hover {
+    background: #f0f5fc;
+  }
+}
