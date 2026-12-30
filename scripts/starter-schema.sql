@@ -1,4 +1,4 @@
--- 배포 때 BAZE 가 이 파일을 D1 에 적용한다. 바꿀 때는 기존 표를 지우지 말고 더하기만 한다.
+-- 미사용 기본 양식 기능의 로컬 개발용 스키마. 공개 사이트에는 포함하지 않는다.
 CREATE TABLE IF NOT EXISTS rate_limit (
   key TEXT PRIMARY KEY,
   count INTEGER NOT NULL,
